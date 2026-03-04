@@ -1,0 +1,55 @@
+.fastfree{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 140px;
+}
+.fast-boxes{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    gap: 88px;
+}
+.fast-box{
+    width: 262px;
+    height: 161px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.icon-fast{
+    width: 80px;
+    height: 80px;
+    background: rgba(126, 126, 127, 0.87);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+.icon-free{
+    width: 58px;
+    height: 58px;
+    background-color: rgba(0, 0, 0, 1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 1);
+    font-size: 36px;
+}
+.fast-box h3{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    margin-bottom: 8px;
+}
+.fast-box p {
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 400;
+}
